@@ -17,10 +17,9 @@ I'm particularly interested in how AI can improve everyday operations and make s
 - **AI Leads CRM** — A workflow for capturing and classifying leads, keeping track of interactions and storing data in PostgreSQL.
 - **Dental Clinic Automation** — An email assistant that handles common questions and routes urgent or complex messages to staff.
 - **Job Search Automation** — A workflow that finds job listings, filters duplicates and sends notifications through Telegram.
-- **Restaurant Management System** — Currently working on a dashboard for managing orders and WhatsApp conversations.
-- **[Collaborative Marketplace](https://github.com/BlackCoffeeIA/marketplace-colaborativo)** — A web development project with a product API.
+- **[Restaurant Management System](https://github.com/BlackCoffeeIA/panel-rotiseria)** — A self-hosted platform for managing orders, kitchen operations, WhatsApp conversations and sales reports, with optional AI-assisted order taking and audio transcription. Built with Next.js, PostgreSQL, Redis and Docker.
 
-I'm preparing the repositories and documentation for the automation projects before making them public.
+The remaining automation projects are being prepared for public release.
 
 ---
 
