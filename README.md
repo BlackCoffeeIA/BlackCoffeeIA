@@ -19,8 +19,6 @@ I'm particularly interested in how AI can improve everyday operations and make s
 - **Job Search Automation** — A workflow that finds job listings, filters duplicates and sends notifications through Telegram.
 - **[Restaurant Management System](https://github.com/BlackCoffeeIA/panel-rotiseria)** — A self-hosted platform for managing orders, kitchen operations, WhatsApp conversations and sales reports, with optional AI-assisted order taking and audio transcription. Built with Next.js, PostgreSQL, Redis and Docker.
 
-The remaining automation projects are being prepared for public release.
-
 ---
 
 **BlackCoffeeIA**
